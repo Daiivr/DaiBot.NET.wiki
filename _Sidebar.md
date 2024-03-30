@@ -1,4 +1,4 @@
 [Inicio](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki)
-1. [Detalles del inicio del bot](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Detalles-de-inicio-del-bot)
+1. [Detalles del inicio del bot](https://github.com/Daiivr/DaiBot.NET/wiki/Detalles-de-inicio-del-bot)
     * [Configuración de una nueva conexión USB](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Configuraci%C3%B3n-de-una-nueva-conexi%C3%B3n-USB)
     * [Compilando el .sln](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Compilando-el-.sln)
