@@ -1,5 +1,4 @@
-Welcome to the DaiBot.NET wiki!
-¡Bienvenido a la wiki de **SysBot.NET**! **(Esta Wiki es solo una traduccion de la original que puedes encontrar [aqui](https://github.com/kwsch/SysBot.NET/wiki))**                                                                                                       
+¡Bienvenido a la wiki de **DaiBot.Net**!                                                                                                       
 Consulte la barra lateral a la derecha para obtener una lista de temas en la Wiki.                                                                       
 (En dispositivos móviles, la barra lateral está en la parte inferior de esta página... ¡sigue desplazándote!)
 
