@@ -45,7 +45,7 @@ Para un mejor uso de DaiBot.NET, recomendamos una instalación limpia de Atmosph
    * `3` para Leyendas: Arceus
    * `4` para Escarlata y Violeta
    * `5` para Let's Go, Pikachu/Eevee
-* Si lo hizo correctamente, el juego debería mostrarse en el encabezado como "(SWSH)", "(BDSP)", "(LA)", "(SV) o "(LGPE)".
+* Si lo hizo correctamente, el juego debería mostrarse en el encabezado como "(SWSH)", "(BDSP)", "(LA)", "(SV)" o "(LGPE)".
 * No puede mezclar bots de diferentes juegos (por ejemplo, Sword y Shield pueden estar en la misma instancia del programa, Sword y Brilliant Diamond no pueden estar en la misma instancia del programa). Ejecute el bot para cada juego en una carpeta separada.
 * Agregar un tipo de bot que no es compatible con el juego actual generará un mensaje de error.
 ## Requisitos dentro del juego
